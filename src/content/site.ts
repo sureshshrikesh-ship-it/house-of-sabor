@@ -42,6 +42,8 @@ export type Cubano = {
   badge?: string;
   doodle: DoodleName;
   tone: Tone;
+  /** Square photo shown on the card in place of the doodle */
+  photo?: { src: string; alt: string };
 };
 
 // Cuban sandwiches, from the House of Sabor menu
@@ -54,6 +56,7 @@ export const signature: Cubano[] = [
     badge: "Chef's favourite",
     doodle: "sandwich",
     tone: "red",
+    photo: { src: "/photos/card-slow-burn.jpg", alt: "The Slow Burn on a wooden board, lamb and pickled cucumber spilling out" },
   },
   {
     name: "The Chick Fix",
@@ -62,6 +65,7 @@ export const signature: Cubano[] = [
     veg: false,
     doodle: "chilli",
     tone: "ink",
+    photo: { src: "/photos/card-chick-fix.jpg", alt: "The Chick Fix cut in half, showing chicken, pepperoni and coriander pesto" },
   },
   {
     name: "The Shroom Affair",

@@ -726,9 +726,29 @@ svg {
 }
 .ticket__doodle {
   width: 78%;
-  height: 120px;
-  margin: 0 auto 1.1rem;
+  height: 170px;
+  margin: 0.6rem auto 1.1rem;
   color: var(--doodle);
+}
+/* Real photo: a print stuck onto the ticket */
+.ticket__photo {
+  width: 170px;
+  max-width: 78%;
+  aspect-ratio: 1;
+  height: auto;
+  margin: 0.6rem auto 1.1rem;
+  object-fit: cover;
+  border: 5px solid var(--paper);
+  border-radius: 6px;
+  box-shadow: 5px 5px 0 var(--frame);
+  rotate: -3deg;
+}
+.ticket:nth-child(even) .ticket__photo {
+  rotate: 3deg;
+}
+.ticket--ink .ticket__photo {
+  border-color: var(--ink);
+  box-shadow: 5px 5px 0 var(--paper);
 }
 .ticket__name {
   font-family: var(--font-display);

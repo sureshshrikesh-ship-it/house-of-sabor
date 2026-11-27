@@ -128,7 +128,18 @@ export default function Home() {
               <li key={item.name} className={`ticket ticket--${item.tone}`}>
                 <div className="ticket__panel">
                   {item.badge ? <span className="ticket__badge">{item.badge}</span> : null}
-                  <Doodle name={item.doodle} className="ticket__doodle" />
+                  {item.photo ? (
+                    <img
+                      className="ticket__photo"
+                      src={item.photo.src}
+                      alt={item.photo.alt}
+                      width={640}
+                      height={640}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <Doodle name={item.doodle} className="ticket__doodle" />
+                  )}
                   <h3 className="ticket__name">{item.name}</h3>
                   <p className="ticket__line">{item.line}</p>
                   <div className="ticket__foot">
