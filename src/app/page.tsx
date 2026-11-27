@@ -28,30 +28,35 @@ export default function Home() {
       <Nav />
 
       <main id="main">
-        {/* HERO */}
+        {/* HERO: Lights on */}
         <section className="hero" id="top" aria-labelledby="hero-title">
           <div className="hero__pattern" aria-hidden="true" />
+          <div className="hero__photo">
+            <img
+              src="/photos/hero-chick-fix.jpg"
+              alt="The Chick Fix cut open: pressed bread, chicken, pepperoni and coriander pesto"
+              width={1066}
+              height={1600}
+              fetchPriority="high"
+            />
+          </div>
           <div className="hero__inner">
-            <h1 className="hero__title" id="hero-title">
-              <span className="hero__row hero__row--1">
-                A little <span className="hero__ink">chaos.</span>
-                <Doodle name="chilli" className="hero__doodle hero__doodle--chilli" tilt={24} />
-              </span>
-              <span className="hero__row hero__row--2">
-                A lot of
-                <Doodle name="coriander" className="hero__doodle hero__doodle--coriander" tilt={-14} />
-              </span>
-              <span className="hero__row hero__row--3">Flavour.</span>
+            <h1 className="neon" id="hero-title">
+              <span className="neon__white">A little chaos.</span>
+              <span className="neon__red">A lot of flavour.</span>
             </h1>
             <p className="hero__kannada" lang="kn">
               {site.nameKannada}
             </p>
-
-            <div className="hero__art" aria-hidden="true">
-              <Doodle name="sandwich" className="hero__sandwich" tilt={-12} />
+            <p className="hero__sub">Cuban-pressed sandwiches, wings and loaded fries in Bengaluru.</p>
+            <div className="hero__actions">
+              <a className="btn btn--red" href={site.ordering.primary.href}>
+                Order now
+              </a>
+              <a className="btn btn--ghost" href="#menu">
+                See the menu
+              </a>
             </div>
-
-            <Stamp className="hero__stamp" text="CUBAN SANDWICHES ★ BENGALURU ★" center="SABOR" />
           </div>
         </section>
 

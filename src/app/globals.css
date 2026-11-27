@@ -311,144 +311,154 @@ svg {
 }
 
 /* ============================================================
-   Hero
+   Hero: "Lights on" — the shop at night, neon headline, the Chick Fix
    ============================================================ */
 .hero {
   position: relative;
   overflow: hidden;
-  background: var(--red);
+  isolation: isolate;
+  background: radial-gradient(70% 90% at 25% 45%, #2a1012 0, var(--ink) 65%);
   color: var(--paper);
-  padding: clamp(4.5rem, 9vw, 7rem) var(--gutter) clamp(3.5rem, 7vw, 5.5rem);
+  min-height: clamp(540px, 64vw, 700px);
+  display: grid;
 }
+/* Faint packaging doodles in the dark, like option 1's pattern */
 .hero__pattern {
   position: absolute;
   inset: 0;
-  background: var(--ink);
-  -webkit-mask: url("/brand/pattern-red.svg") 0 0 / 460px auto repeat;
-  mask: url("/brand/pattern-red.svg") 0 0 / 460px auto repeat;
-  opacity: 0.09;
+  z-index: -2;
+  background: var(--red);
+  -webkit-mask: url("/brand/pattern-red.svg") 0 0 / 440px auto repeat;
+  mask: url("/brand/pattern-red.svg") 0 0 / 440px auto repeat;
+  opacity: 0.08;
+}
+.hero__photo {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: 58%;
+  height: 100%;
+}
+.hero__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 62%;
+  /* Fade into the dark so the doodle pattern runs on behind it */
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / 0.35) 18%, #000 52%);
+  mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / 0.35) 18%, #000 52%);
 }
 .hero__inner {
   position: relative;
   max-width: var(--max);
+  width: 100%;
   margin: 0 auto;
-  min-height: min(68vh, 640px);
+  padding: clamp(4.5rem, 8vw, 6.5rem) var(--gutter);
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
-.hero__title {
-  position: relative;
-  z-index: 2;
+.neon {
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: clamp(4.2rem, 13.5vw, 12.5rem);
-  line-height: 0.84;
-  letter-spacing: 0.005em;
+  font-size: clamp(3.8rem, 9.5vw, 8.6rem);
+  line-height: 0.88;
+  letter-spacing: 0.01em;
   text-transform: uppercase;
+  max-width: 8.5ch;
 }
-.hero__row {
+.neon span {
   display: block;
-  position: relative;
-  width: fit-content;
 }
-.hero__row--2 {
-  margin-left: 0.55em;
+.neon__white {
+  color: #fff7ef;
+  text-shadow: 0 0 2px #fff, 0 0 10px rgb(255 240 225 / 0.9), 0 0 26px rgb(255 120 90 / 0.55),
+    0 0 60px rgb(239 47 63 / 0.45);
 }
-.hero__row--3 {
-  font-size: 1.32em;
-  line-height: 0.82;
-  margin-top: 0.02em;
+.neon__red {
+  color: #ff5a4a;
+  text-shadow: 0 0 2px #ffd2c8, 0 0 12px rgb(255 90 70 / 0.95), 0 0 30px rgb(239 47 63 / 0.8),
+    0 0 70px rgb(239 47 63 / 0.6);
 }
-.hero__ink {
-  color: var(--ink);
+/* One orchestrated moment: the sign flickers on as the page loads */
+.neon__white {
+  animation: flick-white 1.6s steps(1) both;
 }
-.hero__doodle {
-  position: absolute;
-  color: var(--ink);
-  pointer-events: none;
+.neon__red {
+  animation: flick-red 2.2s steps(1) both;
 }
-.hero__doodle--chilli {
-  width: 0.48em;
-  right: -0.52em;
-  top: -0.32em;
+@keyframes flick-white {
+  0% { opacity: 0.08; text-shadow: none; }
+  12% { opacity: 1; }
+  16% { opacity: 0.15; text-shadow: none; }
+  24% { opacity: 1; }
+  30% { opacity: 0.25; text-shadow: none; }
+  36%, 100% { opacity: 1; }
 }
-.hero__doodle--coriander {
-  width: 0.46em;
-  left: -0.62em;
-  top: 0.02em;
-  color: var(--paper);
+@keyframes flick-red {
+  0%, 30% { opacity: 0.08; text-shadow: none; }
+  42% { opacity: 1; }
+  47% { opacity: 0.2; text-shadow: none; }
+  55% { opacity: 1; }
+  60% { opacity: 0.3; text-shadow: none; }
+  68%, 100% { opacity: 1; }
 }
 .hero__kannada {
-  position: relative;
-  z-index: 3;
-  width: fit-content;
-  margin: -0.15em 0 0 clamp(0.5rem, 6vw, 5rem);
-  rotate: -5deg;
-  background: var(--ink);
-  color: var(--paper);
-  padding: 0.25em 0.6em 0.05em;
+  margin-top: 1.1rem;
   font-family: var(--font-kannada);
   font-weight: 800;
-  font-size: clamp(1.6rem, 4vw, 3rem);
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
   line-height: 1.25;
-  border-radius: 6px;
-  box-shadow: 6px 6px 0 rgb(16 15 13 / 0.25);
+  color: #ff8a6b;
+  text-shadow: 0 0 14px rgb(255 90 70 / 0.6);
 }
-.hero__art {
-  position: absolute;
-  z-index: 1;
-  right: -3%;
-  bottom: -2%;
-  width: min(48%, 600px);
-  pointer-events: none;
+.hero__sub {
+  margin-top: 0.8rem;
+  max-width: 40ch;
+  color: #d9d4ce;
 }
-.hero__sandwich {
-  width: 100%;
+.hero__actions {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.25rem;
+}
+.hero .btn--red {
+  border-color: var(--red);
+  box-shadow: 0 0 24px rgb(239 47 63 / 0.55);
+}
+.hero .btn--red:hover {
+  box-shadow: 0 0 32px rgb(239 47 63 / 0.75);
+}
+.btn--ghost {
+  background: transparent;
   color: var(--paper);
-  filter: drop-shadow(10px 12px 0 rgb(16 15 13 / 0.9));
+  border-color: var(--paper);
+  box-shadow: none;
 }
-.hero__stamp {
-  position: absolute;
-  z-index: 3;
-  top: -3%;
-  right: 2%;
-  width: clamp(110px, 14vw, 170px);
-  color: var(--paper);
-  rotate: 12deg;
+.btn--ghost:hover {
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: none;
 }
 
-@media (max-width: 860px) {
-  .hero__inner {
+@media (max-width: 760px) {
+  .hero {
     min-height: 0;
   }
-  .hero__art {
+  .hero__photo {
     position: relative;
-    right: auto;
-    bottom: auto;
-    width: 88%;
-    margin: 2.5rem 0 0 auto;
+    z-index: 0;
+    width: 100%;
+    height: 360px;
+    order: -1;
   }
-  .hero__stamp {
-    top: auto;
-    bottom: -4%;
-    right: auto;
-    left: 0;
-    width: 96px;
+  .hero__photo img {
+    -webkit-mask-image: linear-gradient(0deg, transparent 0, #000 45%);
+    mask-image: linear-gradient(0deg, transparent 0, #000 45%);
   }
-  .hero__doodle--chilli {
-    right: -0.46em;
-  }
-}
-
-@media (max-width: 480px) {
-  .hero__row--2 {
-    margin-left: 0.5em;
-  }
-  .hero__doodle--chilli {
-    width: 0.4em;
-    right: -0.36em;
-    top: -0.42em;
+  .hero__inner {
+    padding-top: 0.5rem;
   }
 }
 
