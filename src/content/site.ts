@@ -152,7 +152,6 @@ export const gallery: Photo[] = [
   { src: "/photos/chick-fix-halves.jpg", alt: "Two halves of The Chick Fix on a white plate", width: 1200, height: 720, size: "wide" },
   { src: "/photos/slow-burn-board.jpg", alt: "The Slow Burn on a wooden board, stuffed with lamb", width: 799, height: 1200, size: "tall" },
   { src: "/photos/slow-burn-build.jpg", alt: "Building The Slow Burn: lamb topped with pickled cucumber", width: 799, height: 1200 },
-  { src: "/photos/sabor-box.jpg", alt: "The House of Sabor box with its orange food doodle print", width: 799, height: 1200 },
   { src: "/photos/sandwich-art.jpg", alt: "A framed sketch of a pressed sandwich on the shop wall", width: 753, height: 1200 },
-  { src: "/photos/chick-fix-board.jpg", alt: "The Chick Fix halves stacked on a plate", width: 799, height: 1200 },
+  { src: "/photos/chick-fix-board.jpg", alt: "The Chick Fix halves stacked on a plate", width: 799, height: 1200, size: "tall" },
 ];
