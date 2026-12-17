@@ -290,7 +290,17 @@ export default function Home() {
                   <span key={l}>{l}</span>
                 ))}
               </address>
-              <p className="find__price">Most orders {site.location.priceRange}</p>
+            </div>
+            <div className="find__col">
+              <h3 className="find__label">When</h3>
+              <dl className="find__text find__hours">
+                {site.location.hours.map((h) => (
+                  <div key={h.days}>
+                    <dt>{h.days}</dt>
+                    <dd>{h.time}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
             <div className="find__col">
               <h3 className="find__label">Say hello</h3>
