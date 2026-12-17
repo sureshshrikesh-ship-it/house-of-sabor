@@ -1151,12 +1151,22 @@ svg {
   display: block;
 }
 .find__hours div {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
+  display: grid;
+}
+.find__hours dt,
+.find__hours dd {
+  white-space: nowrap;
 }
 .find__hours dt {
   font-weight: 600;
+}
+.find__hours div + div {
+  margin-top: 0.5rem;
+}
+.find__price {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
 }
 .find__contact li + li {
   margin-top: 0.35rem;

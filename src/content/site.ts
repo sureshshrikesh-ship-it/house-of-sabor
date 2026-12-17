@@ -13,16 +13,21 @@ export const site = {
   contact: {
     phone: "+91 82177 62185",
     phoneHref: "tel:+918217762185",
+    whatsappHref: "https://wa.me/918217762185",
     email: "houseofsabor@gmail.com",
     instagram: "@houseofsabor.in",
     instagramHref: "https://www.instagram.com/houseofsabor.in/",
   },
 
-  // TODO: confirm address, hours and map link
   location: {
-    lines: ["Your street address", "Neighbourhood, Bengaluru 5600XX"],
-    hours: [{ days: "Every day", time: "11 am – 11 pm" }],
-    mapsHref: "https://maps.google.com/?q=House+of+Sabor+Bengaluru",
+    lines: ["Amruthahalli Main Rd, Hoodi Layout", "Jakkuru Layout, Jakkuru", "Bengaluru, Karnataka 560092"],
+    hours: [
+      { days: "Tuesday – Sunday", time: "2 pm – 10 pm" },
+      { days: "Monday", time: "Closed" },
+    ],
+    priceRange: "₹200–600",
+    mapsHref:
+      "https://www.google.com/maps/search/?api=1&query=House+of+Sabor%2C+Amruthahalli+Main+Rd%2C+Jakkuru%2C+Bengaluru+560092",
   },
 
   // TODO: add real Swiggy / Zomato links

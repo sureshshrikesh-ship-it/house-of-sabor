@@ -19,9 +19,40 @@ function VegMark({ veg, compact = false }: { veg: boolean; compact?: boolean }) 
 
 const rupee = (n: number) => `₹${n}`;
 
+const restaurantSchema = {
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  name: site.name,
+  servesCuisine: ["Cuban sandwiches", "Sandwiches", "Wings", "Loaded fries"],
+  telephone: "+918217762185",
+  email: site.contact.email,
+  priceRange: site.location.priceRange,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Amruthahalli Main Rd, Hoodi Layout, Jakkuru Layout, Jakkuru",
+    addressLocality: "Bengaluru",
+    addressRegion: "Karnataka",
+    postalCode: "560092",
+    addressCountry: "IN",
+  },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      opens: "14:00",
+      closes: "22:00",
+    },
+  ],
+  sameAs: [site.contact.instagramHref],
+};
+
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(restaurantSchema).replace(/</g, "\\u003c") }}
+      />
       <a className="skip" href="#main">
         Skip to content
       </a>
@@ -273,12 +304,18 @@ export default function Home() {
                   </div>
                 ))}
               </dl>
+              <p className="find__price">Most orders {site.location.priceRange}</p>
             </div>
             <div className="find__col">
               <h3 className="find__label">Say hello</h3>
               <ul className="find__text find__contact">
                 <li>
                   <a href={site.contact.phoneHref}>{site.contact.phone}</a>
+                </li>
+                <li>
+                  <a href={site.contact.whatsappHref} target="_blank" rel="noreferrer">
+                    WhatsApp us
+                  </a>
                 </li>
                 <li>
                   <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
