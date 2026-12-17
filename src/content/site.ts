@@ -56,7 +56,7 @@ export const signature: Cubano[] = [
     badge: "Chef's favourite",
     doodle: "sandwich",
     tone: "red",
-    photo: { src: "/photos/card-slow-burn.jpg", alt: "The Slow Burn on a wooden board, lamb and pickled cucumber spilling out" },
+    photo: { src: "/photos/card-slow-burn.jpg", alt: "The Slow Burn: slow-braised lamb and pickled cucumber in a pressed roll" },
   },
   {
     name: "The Chick Fix",
@@ -65,7 +65,7 @@ export const signature: Cubano[] = [
     veg: false,
     doodle: "chilli",
     tone: "ink",
-    photo: { src: "/photos/card-chick-fix.jpg", alt: "The Chick Fix cut in half, showing chicken, pepperoni and coriander pesto" },
+    photo: { src: "/photos/card-chick-fix.jpg", alt: "The Chick Fix: spiced chicken, pepperoni, lettuce and coriander pesto in a pressed roll" },
   },
   {
     name: "The Shroom Affair",
@@ -74,6 +74,7 @@ export const signature: Cubano[] = [
     veg: true,
     doodle: "onion",
     tone: "paper",
+    photo: { src: "/photos/card-shroom-affair.jpg", alt: "The Shroom Affair: wild mushrooms, caramelised onions and pickled chilli in a pressed roll" },
   },
   {
     name: "The Pesto Twist",
@@ -82,6 +83,7 @@ export const signature: Cubano[] = [
     veg: true,
     doodle: "coriander",
     tone: "red",
+    photo: { src: "/photos/card-pesto-twist.jpg", alt: "The Pesto Twist: paneer, coriander pesto, tomato and lettuce in a pressed roll" },
   },
 ];
 
@@ -147,15 +149,19 @@ export type Photo = {
 
 // Photos from the House of Sabor kitchen, in gallery order
 export const gallery: Photo[] = [
-  { src: "/photos/chick-fix-closeup.jpg", alt: "The Chick Fix cut open: pressed bread, chicken, pepperoni and coriander pesto", width: 799, height: 1200, size: "big" },
+  { src: "/photos/gallery-start.jpg", alt: "A wrapped House of Sabor sandwich in front of a box of lamb loaded fries and two cut Cubanos", width: 607, height: 910, size: "big" },
   { src: "/photos/kitchen-counter.jpg", alt: "The House of Sabor open kitchen with a chef at the counter", width: 1200, height: 800, size: "wide" },
-  { src: "/photos/lamb-loaded-fries.jpg", alt: "Lamb loaded fries with cheese sauce, herbs and hot sauce", width: 799, height: 1200, size: "tall" },
-  { src: "/photos/slow-burn-in-hand.jpg", alt: "A gloved hand holding The Slow Burn over the board", width: 799, height: 1200 },
-  { src: "/photos/good-food-good-mood.jpg", alt: "A framed poster on the wall reading Good food, good mood", width: 799, height: 1200 },
+  { src: "/photos/wings.jpg", alt: "Honey glazed wings with sesame seeds on Sabor printed paper", width: 958, height: 639, size: "wide" },
+  { src: "/photos/sandwiches-on-the-press.jpg", alt: "Four Cuban sandwiches lined up on the hot press", width: 607, height: 910, size: "tall" },
+  { src: "/photos/lamb-loaded-fries-plate.jpg", alt: "Lamb loaded fries with cheese sauce and fresh herbs", width: 607, height: 910, size: "tall" },
+  { src: "/photos/chick-fix-closeup.jpg", alt: "The Chick Fix cut open: pressed bread, chicken, pepperoni and coriander pesto", width: 799, height: 1200 },
+  { src: "/photos/paneer-loaded-fries.jpg", alt: "Paneer loaded fries with cheese sauce and pickled jalapeños", width: 607, height: 910 },
+  { src: "/photos/paneer-poppers.jpg", alt: "Golden paneer poppers with orange dipping sauce", width: 607, height: 910 },
   { src: "/photos/lamb-on-the-grill.jpg", alt: "Lamb searing on the grill", width: 799, height: 1200, size: "tall" },
+  { src: "/photos/good-food-good-mood.jpg", alt: "A framed poster on the wall reading Good food, good mood", width: 799, height: 1200 },
   { src: "/photos/chick-fix-halves.jpg", alt: "Two halves of The Chick Fix on a white plate", width: 1200, height: 720, size: "wide" },
-  { src: "/photos/slow-burn-board.jpg", alt: "The Slow Burn on a wooden board, stuffed with lamb", width: 799, height: 1200, size: "tall" },
   { src: "/photos/slow-burn-build.jpg", alt: "Building The Slow Burn: lamb topped with pickled cucumber", width: 799, height: 1200 },
+  { src: "/photos/slow-burn-in-hand.jpg", alt: "A gloved hand holding The Slow Burn over the board", width: 799, height: 1200 },
   { src: "/photos/sandwich-art.jpg", alt: "A framed sketch of a pressed sandwich on the shop wall", width: 753, height: 1200 },
-  { src: "/photos/chick-fix-board.jpg", alt: "The Chick Fix halves stacked on a plate", width: 799, height: 1200, size: "tall" },
+  { src: "/photos/slow-burn-board.jpg", alt: "The Slow Burn on a wooden board, stuffed with lamb", width: 799, height: 1200 },
 ];
