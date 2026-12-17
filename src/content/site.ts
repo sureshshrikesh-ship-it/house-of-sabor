@@ -153,8 +153,6 @@ export type Photo = {
   name: string;
   /** Short line under the name */
   note: string;
-  /** Menu price in rupees, for dishes */
-  price?: number;
   group: PhotoGroup;
 };
 
@@ -168,19 +166,19 @@ export const galleryGroups: { id: PhotoGroup | "all"; label: string }[] = [
 // Photos from the House of Sabor kitchen, in gallery order
 export const gallery: Photo[] = [
   { src: "/photos/gallery-start.jpg", width: 607, height: 910, name: "Lamb loaded fries + a Cubano to go", note: "Packed in the Sabor box", group: "kitchen" },
-  { src: "/photos/dish-slow-burn.jpg", width: 607, height: 910, name: "The Slow Burn", price: 349, note: "Slow-braised lamb, pickled cucumber", group: "cubano" },
-  { src: "/photos/dish-chick-fix.jpg", width: 607, height: 910, name: "The Chick Fix", price: 279, note: "Spiced chicken, pepperoni, coriander pesto", group: "cubano" },
-  { src: "/photos/wings.jpg", width: 958, height: 639, name: "Wings", price: 239, note: "Glazed and sesame-topped", group: "sides" },
-  { src: "/photos/dish-shroom-affair.jpg", width: 607, height: 910, name: "The Shroom Affair", price: 249, note: "Wild mushrooms, caramelised onions", group: "cubano" },
-  { src: "/photos/lamb-loaded-fries-plate.jpg", width: 607, height: 910, name: "Lamb Loaded Fries", price: 289, note: "Our bestseller", group: "sides" },
+  { src: "/photos/dish-slow-burn.jpg", width: 607, height: 910, name: "The Slow Burn", note: "Slow-braised lamb, pickled cucumber", group: "cubano" },
+  { src: "/photos/dish-chick-fix.jpg", width: 607, height: 910, name: "The Chick Fix", note: "Spiced chicken, pepperoni, coriander pesto", group: "cubano" },
+  { src: "/photos/wings.jpg", width: 958, height: 639, name: "Wings", note: "Glazed and sesame-topped", group: "sides" },
+  { src: "/photos/dish-shroom-affair.jpg", width: 607, height: 910, name: "The Shroom Affair", note: "Wild mushrooms, caramelised onions", group: "cubano" },
+  { src: "/photos/lamb-loaded-fries-plate.jpg", width: 607, height: 910, name: "Lamb Loaded Fries", note: "Our bestseller", group: "sides" },
   { src: "/photos/sandwiches-on-the-press.jpg", width: 607, height: 910, name: "On the press", note: "Four Cubanos getting crisp", group: "kitchen" },
-  { src: "/photos/dish-pesto-twist.jpg", width: 607, height: 910, name: "The Pesto Twist", price: 249, note: "Paneer, coriander pesto, tomato", group: "cubano" },
-  { src: "/photos/paneer-loaded-fries.jpg", width: 607, height: 910, name: "Paneer Loaded Fries", price: 219, note: "Spiced paneer, cheese sauce", group: "sides" },
-  { src: "/photos/paneer-poppers.jpg", width: 607, height: 910, name: "Paneer Poppers", price: 249, note: "Molten cheese centre", group: "sides" },
+  { src: "/photos/dish-pesto-twist.jpg", width: 607, height: 910, name: "The Pesto Twist", note: "Paneer, coriander pesto, tomato", group: "cubano" },
+  { src: "/photos/paneer-loaded-fries.jpg", width: 607, height: 910, name: "Paneer Loaded Fries", note: "Spiced paneer, cheese sauce", group: "sides" },
+  { src: "/photos/paneer-poppers.jpg", width: 607, height: 910, name: "Paneer Poppers", note: "Molten cheese centre", group: "sides" },
   { src: "/photos/kitchen-counter.jpg", width: 1200, height: 800, name: "The open kitchen", note: "Everything made to order", group: "kitchen" },
-  { src: "/photos/chick-fix-closeup.jpg", width: 799, height: 1200, name: "The Chick Fix", price: 279, note: "Up close, fresh off the press", group: "cubano" },
+  { src: "/photos/chick-fix-closeup.jpg", width: 799, height: 1200, name: "The Chick Fix", note: "Up close, fresh off the press", group: "cubano" },
   { src: "/photos/lamb-on-the-grill.jpg", width: 799, height: 1200, name: "Lamb on the grill", note: "Before it goes into the Slow Burn", group: "kitchen" },
-  { src: "/photos/slow-burn-build.jpg", width: 799, height: 1200, name: "The Slow Burn", price: 349, note: "Lamb going in with pickled cucumber", group: "cubano" },
+  { src: "/photos/slow-burn-build.jpg", width: 799, height: 1200, name: "The Slow Burn", note: "Lamb going in with pickled cucumber", group: "cubano" },
   { src: "/photos/good-food-good-mood.jpg", width: 799, height: 1200, name: "Good food, good mood", note: "On our wall", group: "kitchen" },
-  { src: "/photos/slow-burn-in-hand.jpg", width: 799, height: 1200, name: "The Slow Burn", price: 349, note: "Ready to eat", group: "cubano" },
+  { src: "/photos/slow-burn-in-hand.jpg", width: 799, height: 1200, name: "The Slow Burn", note: "Ready to eat", group: "cubano" },
 ];

@@ -1109,10 +1109,6 @@ svg {
   line-height: 1;
   letter-spacing: 0.02em;
 }
-.pcap__price {
-  color: var(--red);
-  white-space: nowrap;
-}
 .pcap__note {
   font-size: 0.82rem;
   line-height: 1.35;
@@ -1276,9 +1272,9 @@ svg {
 }
 .find__cols {
   margin: clamp(2.5rem, 5vw, 3.5rem) auto 0;
-  max-width: 900px;
+  max-width: 640px;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 2rem;
   text-align: left;
 }
@@ -1300,19 +1296,6 @@ svg {
 }
 .find__text span {
   display: block;
-}
-.find__hours div {
-  display: grid;
-}
-.find__hours dt,
-.find__hours dd {
-  white-space: nowrap;
-}
-.find__hours dt {
-  font-weight: 600;
-}
-.find__hours div + div {
-  margin-top: 0.5rem;
 }
 .find__price {
   margin-top: 0.6rem;

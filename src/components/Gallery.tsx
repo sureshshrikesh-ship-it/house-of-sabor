@@ -7,10 +7,7 @@ import { gallery, galleryGroups, type Photo, type PhotoGroup } from "@/content/s
 function Caption({ photo }: { photo: Photo }) {
   return (
     <>
-      <span className="pcap__name">
-        {photo.name}
-        {photo.price ? <span className="pcap__price"> ₹{photo.price}</span> : null}
-      </span>
+      <span className="pcap__name">{photo.name}</span>
       <span className="pcap__note">{photo.note}</span>
     </>
   );
