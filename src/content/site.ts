@@ -143,30 +143,44 @@ export const fullMenu: MenuGroup[] = [
   },
 ];
 
+export type PhotoGroup = "cubano" | "sides" | "kitchen";
+
 export type Photo = {
   src: string;
-  alt: string;
   width: number;
   height: number;
-  /** Layout hint for the gallery grid */
-  size?: "big" | "tall" | "wide";
+  /** Caption title: the dish name where there is one */
+  name: string;
+  /** Short line under the name */
+  note: string;
+  /** Menu price in rupees, for dishes */
+  price?: number;
+  group: PhotoGroup;
 };
+
+export const galleryGroups: { id: PhotoGroup | "all"; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "cubano", label: "Cubanos" },
+  { id: "sides", label: "Sides" },
+  { id: "kitchen", label: "Kitchen" },
+];
 
 // Photos from the House of Sabor kitchen, in gallery order
 export const gallery: Photo[] = [
-  { src: "/photos/gallery-start.jpg", alt: "A wrapped House of Sabor sandwich in front of a box of lamb loaded fries and two cut Cubanos", width: 607, height: 910, size: "big" },
-  { src: "/photos/kitchen-counter.jpg", alt: "The House of Sabor open kitchen with a chef at the counter", width: 1200, height: 800, size: "wide" },
-  { src: "/photos/wings.jpg", alt: "Honey glazed wings with sesame seeds on Sabor printed paper", width: 958, height: 639, size: "wide" },
-  { src: "/photos/sandwiches-on-the-press.jpg", alt: "Four Cuban sandwiches lined up on the hot press", width: 607, height: 910, size: "tall" },
-  { src: "/photos/lamb-loaded-fries-plate.jpg", alt: "Lamb loaded fries with cheese sauce and fresh herbs", width: 607, height: 910, size: "tall" },
-  { src: "/photos/chick-fix-closeup.jpg", alt: "The Chick Fix cut open: pressed bread, chicken, pepperoni and coriander pesto", width: 799, height: 1200 },
-  { src: "/photos/paneer-loaded-fries.jpg", alt: "Paneer loaded fries with cheese sauce and pickled jalapeños", width: 607, height: 910 },
-  { src: "/photos/paneer-poppers.jpg", alt: "Golden paneer poppers with orange dipping sauce", width: 607, height: 910 },
-  { src: "/photos/lamb-on-the-grill.jpg", alt: "Lamb searing on the grill", width: 799, height: 1200, size: "tall" },
-  { src: "/photos/good-food-good-mood.jpg", alt: "A framed poster on the wall reading Good food, good mood", width: 799, height: 1200 },
-  { src: "/photos/chick-fix-halves.jpg", alt: "Two halves of The Chick Fix on a white plate", width: 1200, height: 720, size: "wide" },
-  { src: "/photos/slow-burn-build.jpg", alt: "Building The Slow Burn: lamb topped with pickled cucumber", width: 799, height: 1200 },
-  { src: "/photos/slow-burn-in-hand.jpg", alt: "A gloved hand holding The Slow Burn over the board", width: 799, height: 1200 },
-  { src: "/photos/sandwich-art.jpg", alt: "A framed sketch of a pressed sandwich on the shop wall", width: 753, height: 1200 },
-  { src: "/photos/slow-burn-board.jpg", alt: "The Slow Burn on a wooden board, stuffed with lamb", width: 799, height: 1200 },
+  { src: "/photos/gallery-start.jpg", width: 607, height: 910, name: "Lamb loaded fries + a Cubano to go", note: "Packed in the Sabor box", group: "kitchen" },
+  { src: "/photos/dish-slow-burn.jpg", width: 607, height: 910, name: "The Slow Burn", price: 349, note: "Slow-braised lamb, pickled cucumber", group: "cubano" },
+  { src: "/photos/dish-chick-fix.jpg", width: 607, height: 910, name: "The Chick Fix", price: 279, note: "Spiced chicken, pepperoni, coriander pesto", group: "cubano" },
+  { src: "/photos/wings.jpg", width: 958, height: 639, name: "Wings", price: 239, note: "Glazed and sesame-topped", group: "sides" },
+  { src: "/photos/dish-shroom-affair.jpg", width: 607, height: 910, name: "The Shroom Affair", price: 249, note: "Wild mushrooms, caramelised onions", group: "cubano" },
+  { src: "/photos/lamb-loaded-fries-plate.jpg", width: 607, height: 910, name: "Lamb Loaded Fries", price: 289, note: "Our bestseller", group: "sides" },
+  { src: "/photos/sandwiches-on-the-press.jpg", width: 607, height: 910, name: "On the press", note: "Four Cubanos getting crisp", group: "kitchen" },
+  { src: "/photos/dish-pesto-twist.jpg", width: 607, height: 910, name: "The Pesto Twist", price: 249, note: "Paneer, coriander pesto, tomato", group: "cubano" },
+  { src: "/photos/paneer-loaded-fries.jpg", width: 607, height: 910, name: "Paneer Loaded Fries", price: 219, note: "Spiced paneer, cheese sauce", group: "sides" },
+  { src: "/photos/paneer-poppers.jpg", width: 607, height: 910, name: "Paneer Poppers", price: 249, note: "Molten cheese centre", group: "sides" },
+  { src: "/photos/kitchen-counter.jpg", width: 1200, height: 800, name: "The open kitchen", note: "Everything made to order", group: "kitchen" },
+  { src: "/photos/chick-fix-closeup.jpg", width: 799, height: 1200, name: "The Chick Fix", price: 279, note: "Up close, fresh off the press", group: "cubano" },
+  { src: "/photos/lamb-on-the-grill.jpg", width: 799, height: 1200, name: "Lamb on the grill", note: "Before it goes into the Slow Burn", group: "kitchen" },
+  { src: "/photos/slow-burn-build.jpg", width: 799, height: 1200, name: "The Slow Burn", price: 349, note: "Lamb going in with pickled cucumber", group: "cubano" },
+  { src: "/photos/good-food-good-mood.jpg", width: 799, height: 1200, name: "Good food, good mood", note: "On our wall", group: "kitchen" },
+  { src: "/photos/slow-burn-in-hand.jpg", width: 799, height: 1200, name: "The Slow Burn", price: 349, note: "Ready to eat", group: "cubano" },
 ];

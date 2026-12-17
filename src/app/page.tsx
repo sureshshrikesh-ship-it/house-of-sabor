@@ -2,7 +2,8 @@
 import { Nav } from "@/components/Nav";
 import { Doodle } from "@/components/Doodle";
 import { Stamp } from "@/components/Stamp";
-import { site, signature, mealDeal, fullMenu, gallery } from "@/content/site";
+import { Gallery } from "@/components/Gallery";
+import { site, signature, mealDeal, fullMenu } from "@/content/site";
 
 function CheckerBand() {
   return <div className="checker" aria-hidden="true" />;
@@ -250,13 +251,9 @@ export default function Home() {
             </svg>
           </div>
 
-          <ul className="gallery__grid">
-            {gallery.map((p) => (
-              <li key={p.src} className={`gallery__item${p.size ? ` gallery__item--${p.size}` : ""}`}>
-                <img src={p.src} alt={p.alt} width={p.width} height={p.height} loading="lazy" decoding="async" />
-              </li>
-            ))}
-          </ul>
+          <div className="gallery__body">
+            <Gallery />
+          </div>
 
           <div className="gallery__cta">
             <a className="btn btn--red" href={site.contact.instagramHref} target="_blank" rel="noreferrer">
